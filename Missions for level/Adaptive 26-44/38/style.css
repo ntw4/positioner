@@ -373,9 +373,6 @@ footer .footer_height{
     .sectioner section{
         width: 100%;
     }
-    .team{
-
-    }
 }
 @media (min-width: 500px) and (max-width: 750px) {
     .sectioner section{
