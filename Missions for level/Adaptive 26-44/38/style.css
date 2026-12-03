@@ -1,0 +1,303 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #faf5ff;
+}
+/* ОСновные */
+.container{
+    max-width: 1200px;
+    width: 100vw;
+    margin: 0 auto;
+}
+
+.just_space{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+/* шапко */
+header{
+    background-color: blueviolet;
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+    align-items: center;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+}
+.logotype{
+    font-size: 25px;
+    font-weight: bold;
+}
+header section a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    transition-duration: 0.1s;
+    transition-timing-function: linear;
+    transition-property: color;
+}
+header section a:hover{
+    color: #838383;
+}
+
+
+
+
+
+.main_header{
+    padding: 80px 32px;
+    color: white;
+    background: linear-gradient(90deg, #8804c5 0, #a411e9 30%, #d105ec 100%);
+    flex-direction: column;
+}
+.main_header h1{
+    font-size: 40px;
+}
+.main_header span{
+    font-size: 18px;
+}
+.main_header a{
+    text-decoration: none;
+    padding: 10px 20px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.3s;
+    margin-top: 50px;
+}
+.main_header .other_button{
+    background-color: white;
+    color: blueviolet;
+}
+
+
+
+
+
+
+
+
+/* 2 */
+.statistics{
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    padding: 70px 80px;
+}
+.statistics section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.stats_span{
+    color: blueviolet;
+    font-size: 40px;
+    font-weight: bold;
+}
+.stats_name{
+    color: gray;
+    font-size: 15px;
+}
+/* 3 */
+.our_service{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 30px;
+    background-color: #f4ebfd;
+}
+.our_service h2, .our_service span{
+    align-items: center;
+    margin-top: 20px;
+    color: #838383;
+}
+.our_service h2{
+    color: blueviolet;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.cards section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: calc((100% - 2% * 5) / 4 );
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+}
+.cards section div{
+    font-size: 40px;
+}
+.cards section p{
+    margin-top: 20px;
+    color: blueviolet;
+}
+.cards_name{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* 4 */
+.client_say{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px;
+    background-color: white;
+}
+.client_say h2{
+    color: blueviolet;
+    font-size: 30px;
+}
+.say::after, .say::before{
+    content: '"';
+}
+.comentar{
+    margin-top: 40px;
+    width: calc(100% / 2 - 1.5%);
+    background-color: #f4ebfd;
+    padding: 40px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.say{
+    color: blueviolet;
+    font-style: italic;
+}
+.name{
+    margin-top: 25px;
+    color: blueviolet;
+    font-weight: 600;
+}
+.work_and_inc{
+    margin-top: 10px;
+    color: #838383;
+}
+
+
+
+/* 5 */
+.teamytes{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.teamytes section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+    margin-top: 50px;
+}
+.team{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f4ebfd;
+    padding: 40px 20%;
+}
+.team h2{
+    margin-top: 40px;
+    color: blueviolet;
+    font-size: 40px;
+}
+.avatar{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #ee96fa;
+}
+.name{
+    color: blueviolet;
+}
+.proffesion{
+    margin-top: 20px;
+    color: #838383;
+}
+
+
+
+/* 6 */
+.ready_to_start{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px;
+    color: white;
+    background: linear-gradient(90deg, #8804c5 0, #a411e9 30%, #d105ec 100%);
+}
+.ready_to_start .heagher{
+    font-size: 40px;
+    font-weight: bold;
+}
+.ready_to_start .pod_heagh{
+    font-size: 20px;
+}
+.ready_to_start p{
+    margin-top: 40px;
+}
+.ready_to_start a{
+    margin-top: 40px;
+    color: blueviolet;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 30px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: white;
+}
+/* подвал */
+footer{
+    background-color: #4c059e;
+    color: white;
+}
+.sectioner_one{
+    border-bottom: 1px solid blueviolet;
+}
+footer .footer_height{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.sectioner{
+    box-sizing: border-box;
+    padding: 40px;
+    gap: 40px;
+}
+.sectioner section{
+    display: flex;
+    flex-direction: column;
+    width: calc(100% / 3 - 1% * 2 / 3);
+}
+.sectioner_one section:nth-child(-n+1){
+    position: relative;
+    top: -15px;
+}
+.sectioner_one section p{
+    margin-top: 10px;
+}
+.footer_href a{
+    color: #838383;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.sectioner_two{
+    display: flex;
+    justify-content: center;
+}
