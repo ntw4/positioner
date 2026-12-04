@@ -136,6 +136,7 @@ header section a:hover{
     align-items: center;
     width: calc(100% / 4);
     margin-top: 20px;
+    text-align: center;
 }
 .stats_span{
     color: blueviolet;
@@ -166,6 +167,7 @@ header section a:hover{
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
+    width: 100%;
 }
 .cards section{
     display: flex;
@@ -173,13 +175,16 @@ header section a:hover{
     flex-direction: column;
     align-items: center;
     background-color: white;
-    width: calc(100% / 4 - 1% * 5 / 4 );
+    width: calc(100% / 4 - 1% * 5 / 4);
     box-sizing: border-box;
     border-radius: 8px;
     padding: 40px;
     text-align: center;
     box-shadow: 0 0 10px gray;
     transition: 0.3s all;
+}
+.card_width{
+    width: 50%;
 }
 .cards section:hover{
     box-shadow: 0 0 15px gray;
@@ -296,9 +301,11 @@ header section a:hover{
 .ready_to_start .heagher{
     font-size: 40px;
     font-weight: bold;
+    text-align: center;
 }
 .ready_to_start .pod_heagh{
     font-size: 20px;
+    text-align: center;
 }
 .ready_to_start p{
     margin-top: 40px;
@@ -373,10 +380,16 @@ footer .footer_height{
     .sectioner section{
         width: 100%;
     }
+    .statistics section{
+        width: 100%;
+    }
 }
 @media (min-width: 500px) and (max-width: 750px) {
     .sectioner section{
         width: calc(100% / 2 - 2% * 1 / 2);
+    }
+    .statistics section{
+        width: calc(100% / 2);
     }
     
 }
@@ -392,28 +405,16 @@ footer .footer_height{
     .teamytes section{
         width: 100%;
     }
+    .cards{
+        justify-content: center;
+    }
 }
 @media (max-width: 800px) {
-    header section{
-        display: flex;
-        position: fixed;
-		flex-direction: column;
-        background-color: #8a2be2;
-        padding: 20px;
-        right: 0;
-        top: -300px;
-        transition: 1s all;
-        z-index: 100;
-    }
-    header section a{
-        font-size: 25px;
-        margin: 5px 10px;
-    }
     header .menu{
         display: block;
     }
-    header .menu:hover + section, header section:hover {
-    top: 0;
+    header section{
+        display: none;
     }
 }
 @media (min-width: 620px) and (max-width: 900px) {
