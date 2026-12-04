@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    height: 100vh;
+    background-image: url(image/17490415689382.jpg);
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    display: flex;
+    width: 500px;
+    border: 2px solid white;
+    flex-direction: column;
+    color: white;
+    box-sizing: border-box;
+    padding: 40px;
+
+    backdrop-filter: blur(5px);
+}
+.text, button{
+    margin-top: 20px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+}
+.text{
+    background-color: transparent;
+    border: 2px solid white;
+    padding: 10px;
+    box-sizing: border-box;
+    color: white;
+    box-shadow: 0 0 3px white;
+    transition: 0.3s all;
+}
+.text:focus{
+    outline: none;
+    box-shadow: 0 0 10px white;
+}
+h2{
+    text-align: center;
+}
+.check_and_forgot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px    ;
+}
+.check_and_forgot section{
+    display: flex;
+    align-items: center;
+}
+.check_and_forgot section label{
+    position: relative;
+    left: 5px;
+    cursor: pointer;
+}
+.check_and_forgot section input{
+    cursor: pointer;
+}
+.check_and_forgot a{
+    color: rgb(191, 191, 191);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.1s all;
+}
+.check_and_forgot a:hover{
+    color: white;
+}
+.dont_acc{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.regist{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.1s all;
+}
+.regist:hover{
+    color: rgb(191, 191, 191);
+}
+button{
+    cursor: pointer;
+    transition: 0.3s all;
+    box-shadow: 0 0 3px white;
+}
+button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 10px white;
+}
+.image_lock, .image_person{
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: -35px;
+    left: 370px;
+}
